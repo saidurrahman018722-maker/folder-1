@@ -1,0 +1,71 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+/*body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: rgb(0, 0, 0);
+  color: #6c6969;
+  
+} */
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-color: #111;
+}
+
+/* Card container */
+.parent {
+ padding: 20px;
+ gap: 20px;
+ display: flex;
+ flex-wrap: wrap;
+ 
+}
+
+/* Card content */
+.child {
+ width: 300px;
+ border: 1px solid white;
+ padding: 20px;
+ text-align: center;
+ border-radius: 10px;
+ background-color: #222;
+
+}
+
+
+/* Image inside card */
+.child img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.child p{
+  margin: 20px 0;
+}
+.child button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: white;
+  color:black;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.child button:hover {
+  background-color: #425c77;
+}
+
